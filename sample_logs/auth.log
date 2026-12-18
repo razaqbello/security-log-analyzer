@@ -1,0 +1,10 @@
+Jun 10 09:58:01 server sshd[101]: Accepted password for razaq from 192.0.2.10 port 51022 ssh2
+Jun 10 10:00:01 server sshd[102]: Failed password for root from 203.0.113.7 port 41001 ssh2
+Jun 10 10:00:04 server sshd[102]: Failed password for root from 203.0.113.7 port 41002 ssh2
+Jun 10 10:00:07 server sshd[102]: Failed password for admin from 203.0.113.7 port 41003 ssh2
+Jun 10 10:00:10 server sshd[102]: Failed password for root from 203.0.113.7 port 41004 ssh2
+Jun 10 10:00:13 server sshd[102]: Failed password for ubuntu from 203.0.113.7 port 41005 ssh2
+Jun 10 10:00:16 server sshd[102]: Failed password for root from 203.0.113.7 port 41006 ssh2
+198.51.100.4 - - [10/Jun/2026:10:02:00 +0000] "GET /index.html HTTP/1.1" 200 1234
+198.51.100.4 - - [10/Jun/2026:10:02:03 +0000] "GET /.env HTTP/1.1" 404 12
+198.51.100.4 - - [10/Jun/2026:10:02:05 +0000] "GET /wp-admin HTTP/1.1" 403 20
